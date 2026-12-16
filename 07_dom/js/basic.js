@@ -14,7 +14,7 @@ function setGreeting(text) {
 function readGreeting() {
     // TODO: 要素の中の文字を読み取る
     // greeting.textContent を、変数 text に代入
-    const text = "";
+    const text = greeting.textContent
     // id="greetingLog" の要素に読み取った文字を表示する
     document.getElementById("greetingLog").textContent = `読み取った文字：${text}`;
 }
