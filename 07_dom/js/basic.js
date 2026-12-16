@@ -50,10 +50,10 @@ function highlightFirst() {
     clearFruits();
     // TODO: 最初に見つかった1つだけ取得
     // querySelector(".fruit") の結果を、変数 first に代入
-    const first = ""
+    const first = document.querySelector(".fruit");
     // TODO: スタイルの背景色を変更
     // first.style.backgroundColor に selectedColor を代入
-
+    first.style.backgroundColor = "#fde68a";
 }
 
 // 3-2. querySelectorAll() で複数取得してハイライト
