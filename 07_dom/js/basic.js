@@ -26,8 +26,8 @@ const textBox = document.getElementById("textBox");
 const htmlBox = document.getElementById("htmlBox");
 
 // タグを含む文字列
-// const tagString = "<strong>太字</strong>の文字";
-const tagString = '<button onclick="alert(\'XSS\')">Click</button>';
+const tagString = "<strong>太字</strong>の文字";
+// const tagString = '<button onclick="alert(\'XSS\')">Click</button>';
 
 function showTagString() {
     // TODO: textContent: タグも「ただの文字」として表示される
