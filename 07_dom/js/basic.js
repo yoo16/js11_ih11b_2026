@@ -31,10 +31,10 @@ const tagString = "<strong>太字</strong>の文字";
 function showTagString() {
     // TODO: textContent: タグも「ただの文字」として表示される
     // textBox.textContent に tagString を代入
-
+    textBox.textContent = tagString
     // TODO: innerHTML: タグとして解釈され、太字になる
     // htmlBox.innerHTML に tagString を代入
-
+    htmlBox.innerHTML = tagString
 }
 
 function clearBoxes() {
