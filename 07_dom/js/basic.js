@@ -8,7 +8,7 @@ const SELECTED_COLOR = "#fde68a";
 function setGreeting(text) {
     // TODO: 要素の中の文字を書き換える
     // greeting.textContent に text を代入
-
+    greeting.textContent = text
 }
 
 function readGreeting() {
