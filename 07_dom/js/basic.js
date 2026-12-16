@@ -72,6 +72,7 @@ function highlightAll() {
     // 見つかった数を表示
     const message = `${fruits.length} 件`;
     // TODO: id="fruitCount" の textContent に message を代入
+    document.querySelector('#fruitCount').textContent = message
 }
 
 // 4. CSS セレクタで指定してハイライト
